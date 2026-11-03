@@ -1,0 +1,13 @@
+---
+title: Recently
+description:
+date: 2026-11-03
+tags:
+  - real-life
+---
+
+It's been a while since I last wrote a post which isn't ideal, but what can you do. It's been a bit of a hectic few months which doesn't help. My last post was published on July 31st, and I moved with my partner from the AirBnB we were staying at in Tokyo to an actual apartment in mid August. The whole process of finding the new place was a bit of a nightmare and overall a very stressful experience, but thankfully we found a real estate agent who both spoke English and was also really kind throughout the whole process. Initially we contacted a Japanese-speaking agency and just had a really terrible time with that so going from that to something that I could say was actually pleasant was pretty nice. However, it wasn't perfect to be sure. For one, coming from the US, I think every time I've looked at apartments, you could view the room before actually applying to it. In Japan, or at least Tokyo, you don't get that luxury. Instead, you can only view a floor plan and some pictures before applying to the apartment. We ended up with a cozy place in Suginami Ward (杉並区) though and so far don't have too many complaints, though there are some to be sure. It's actually in a really convenient location since we're only a 2 minute walk from the Marunouchi line (丸の内線) and can get to Shinjuku Station (新宿駅) in about 15 minutes. Compared to our last commute on the Seibu Shinjuku line (西武新宿線) from Shimo Ochiai Station (下落合駅) it's actually a bit more packed in the mornings, so much so that sometimes I'm surprised I'm able to fit on the train at times.
+
+The one thing that actually was extremely frustrating in the transition to our new place was setting up internet service. All in all, it took about one month between applying for internet service and actually getting it set up. I don't know if I just did something incorrectly or if that's a normal amount of time to take, but that month was not pleasant. Perhaps naively, I thought that being disincentivized from using the internet so much would mean we would be more likely to do other things that didn't require internet but the reality was it just makes life so convenient. Especially for the time shortly after a move, we (mostly my partner) shopped on Amazon to furnish a lot of stuff and it chewed through mobile data like nothing, probably because of all the pictures. All in all, that really sucked and I hope to never repeat it again...
+
+There's some more that happened (going to Hokkaido and buying a mukkuri, signing up for JLPT N3, second term of classes), but I'll cover that later.
