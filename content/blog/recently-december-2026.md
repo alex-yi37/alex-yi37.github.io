@@ -1,0 +1,22 @@
+---
+title: Recently
+description:
+date: 2026-12-09
+tags:
+  - real-life
+---
+
+Between my last post and this one, not much happened I'd say. The routine of going to Japanese language school classes is pretty consistent and, truthfully, my partner and I are homebodies so we don't go out and about too often. That being said, a few big thingds did happen that I'll mention.
+
+First, some of our friends from back in NYC came to Japan for their honeymoon and we got the chance to hang out for a bit. We spent a few days with them when they stayed in Tokyo, going to restaurants, museums, etc and just generally wandering around with them. It was a kind of nice feeling being able to help interpret for them. Not that we did anything too difficult, but it made me think "wow, I actually learned some Japanese while living here". That said, I could definitely be doing more to improve my japanese, especially my speaking and listening. I got the advice to try shadowing (basically listening to audio and repeating what the speaker says, probably with a bit of intention behind it) from a few people now and have tried to do it on and off, but never stuck with it. Maybe I'll try again and make it a habit...
+
+And speaking of studying japanese, we ended up taking the JLPT on December 6th. Both of us decided to go for N3 which is right around the intermediate level. Going into it, we did a few practice tests and made a bit more of an effort to study outside of class though probably not to the degree we should have. Personally, the test was a bit harder than I expected, and I was already thinking it was going to be pretty rough to begin with. The test was broken up into three sections - 語彙 (goi, vocab) / 漢字 (kanji, characters), 文法 (bunpou, grammar) / 読解 (dokkai, reading comprehension) and 聴解 (choukai, listening). I think I actually did alright on the first section, and potentially could have passed the second section. I definitely have the least confidence in my listening score and think I probably failed it. We won't get the results until February next year though so we shall see. I'd say that's most of the life update stuff so far. I'm still toying around with the idea of working on some coding projects, but still haven't gotten much off the ground yet. I created a repo for `snacc-tracc` and that's about it so far. I also got the idea of maybe making a small quiz app where I can basically upload the end of chapter review questions from the japanese grammar textbook that we've been using in my language class so that I could redo them. Alternatively, this could just as (actually, probably more) easily be turned into a set of Anki flash cards and be just as or more effective as a study tool. I think doing it as a little web app would be a good way to try deploying something to AWS and, though I am loathe to try it, get my feet wet with trying to use an AI agent for coding. I also have a passing interest in learning stats, so maybe it'd be possible to implement some sort of stats/analytics feature. Realistically I would probably not use the app often enough to get any real use out of a feature like that, but maybe it could be decent intro to understanding stats stuff.
+
+Besides `snacc-tracc` and the quiz app, I still would like to get through Julia Evan's DNS in a weekend tutorial. I haven't made much progress beyond what I mentioned in my last post. Hopefully I can progress a bit more since I don't have the JLPT looming over me anymore. I think thing I got stuck on during my last attempt was DNS name compression (correct term?) where DNS response byte strings, in an attempt to reduce response size, reference earlier parts (maybe not always?) of the response with byte offsets to denote domain name parts instead of duplicating the bytes. I don't entirely understand it myself, and apparently parsing DNS responses, maybe partly due to DNS compression (?), can have bugs and security issues related to it. Maybe for now I'll accept the implementation without understanding it for the sake of moving on, and revisit it later. Even better would be to read through the RFC document that outlines how DNS compression is specfied, but that's definitely a little beyond my level at the moment.
+
+Overall, looking forward to working on projects and getting to experience my first Christmas and New Years in Japan.
+
+### Other things I was thinking about/maybe would write about
+
+- starting back on cloud-resume challenge?
+- thinking about learning sysadmin/networking stuff again, job prospects? In Japan, in the US, in Canada?
